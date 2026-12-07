@@ -8,7 +8,7 @@ permissions:
 sites:
   - name: NCSS Hack Club Website
     url: https://ncsshackclub.page
-    icon: https://ncsshackclub.page/assets/images/logo.png
+    icon: https://ncsshackclub.page/assets/fav.ico
     
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
@@ -16,7 +16,7 @@ status-website:
   cname: status.ncsshackclub.page
   # baseUrl: /your-repo-name
   logoUrl: https://ncsshackclub.page/assets/images/logo.png
-  favicon: https://ncsshackclub.page/assets/fav.ico
+  favicon: https://ncsshackclub.page/assets/images/logo.png
   name: NCSS Hack Club Status
   introTitle: "**NCSS Hack Club** System Status"
   introMessage: Real-time uptime and incident tracking for NCSS Hack Club website.
